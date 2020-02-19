@@ -29,3 +29,5 @@ in pom
 				<name>Internal Releases</name>
 				<url>https://maven.pkg.github.com/shoeb04/dateUtils</url>
 			</repository>
+---------------
+  <version>1.0</version>
