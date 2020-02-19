@@ -229,4 +229,82 @@
   229  export JAVA_HOME="C:\Program Files\Java\jdk1.8.0_241"
   230  mvn test-compile
   231  mvn test-compile
+ 171  mvn --version
+  172  mvn --version
+  173  mvn --version
+  174  mvn --version
+  175  mvn --version
+  176  mvn --version
+  177  mvn archetype:generate -DgroupId=com.mkyong.core.utils -DartifactId=dateUtils -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
+  178  ll
+  179  cd dateUtils
+  180  ll
+  181  cat pom.xml
+  182  git init
+  183  git init
+  184  git status
+  185  git remote add origin https://github.com/shoeb04/dateUtils
+  186  git pull origin
+  187  git remote -v
+  188  git pull origin master
+  189  ll
+  190  git status
+  191  git add -all
+  192  git add -all
+  193  git add --all
+  194  git status
+  195  git commit -m "adding base code"
+  196  git push origin master
+  197  git branch
+  198  git branch UpdateGroupID
+  199  git branch
+  200  switch UpdatgroupID
+  201  git switch UpdatgroupID
+  202  git switch UpdateGroupID UpdateGroupID
+  203  git switch UpdateGroupID
+  204  ll
+  205  git remote -r
+  206  vi pom.xml
+  207  git push origin UpdateGroupID
+  208  vi pom.xml
+  209  git push origin UpdateGroupID
+  210  vi pom.xml
+  211  git commit -m "change in Pom"
+  212  git commit -am "change in Pom"
+  213  git push origin UpdateGroupID
+  214  git status
+  215  mvn validate
+  216  mvn compile
+  217  ll
+  218  git status
+  219  vi .gitignore
+  220  git status
+  221  cd target/
+  222  ll
+  223  mvn test-compile
+  224  ll
+  225  cd ..
+  226  mvn test-compile
+  227  mvn --version
+  228  export JAVA_HOME=C:\Program Files\Java\jdk1.8.0_241
+  229  export JAVA_HOME="C:\Program Files\Java\jdk1.8.0_241"
+  230  mvn test-compile
+  231  mvn test-compile
+  232  history
+  233  mvn package
+  234  mvn install
+  235  mvn deploy -Dregistry=https://maven.pkg.github.com/shoeb04 -Dtoken=259241c2297c7b5a3d3f0a1a3a4a750cc8f36fe4
+  236  mvn deploy
+  237  mvn deploy
+  238  mvn deploy
+  239  git commit -am "updated"
+  240  git status
+  241  ll
+  242  git push UpdateGroupID
+  243  switch
+  244  git switch master
+  245  git push UpdateGroupID
+  246  git switch master
+  247  git push origin UpdateGroupID
+  248  mvn clean install sonar:sonar
 
