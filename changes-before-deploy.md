@@ -21,3 +21,11 @@ C:\Users\Administrator\dateUtils
 			<url>https://maven.pkg.github.com/OWNER/REPOSITORY</url>
 		</snapshotRepository>-->
 </distributionManagement>
+
+--------------------
+in pom
+<repository>
+				<id>releases</id>
+				<name>Internal Releases</name>
+				<url>https://maven.pkg.github.com/shoeb04/dateUtils</url>
+			</repository>
