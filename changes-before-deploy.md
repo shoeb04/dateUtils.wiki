@@ -8,7 +8,7 @@ in mvn settings.xml
     </server>
 
 in POM
-
+C:\Users\Administrator\dateUtils
 <distributionManagement>
 		<repository>
 				<id>releases</id>
